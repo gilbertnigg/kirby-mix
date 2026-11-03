@@ -16,7 +16,7 @@
 	$thumb = $img->thumb(['width'=>$width, 'height'=>$height]); ?>
     <div class="masonry-item">
         <img src="<?= $thumb->url() ?>" width="<?= $thumb->width() ?>" height="<?= $thumb->height() ?>"
-            alt="<?= $img->alt()->esc() ?>" loading="lazy">
+            alt="<?= $img->alt()->esc() ?>">
     </div>
     <?php endforeach ?>
 </div>
