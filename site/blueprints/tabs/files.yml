@@ -4,7 +4,7 @@ columns:
   - width: 1/1
     sections:
       data_files:
-        headline: Files
+        headline: Dateien
         create: false
         type: files
         batch: true
