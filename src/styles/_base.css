@@ -11,7 +11,7 @@
     }
   }
   body {
-    @apply subpixel-antialiased;
+    @apply antialiased;
     @apply font-sans;
     @apply text-base;
     @apply text-body;
